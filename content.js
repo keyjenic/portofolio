@@ -5,8 +5,8 @@
      Ganti dengan data asli kamu (hapus juga kata TODO:).
    • Gambar: simpan di assets/projects/ atau assets/articles/, lalu
      tulis path-nya. Gambar boleh ditulis sebagai teks biasa
-     ("assets/projects/a.jpg") atau dengan keterangan:
-     { src: "assets/projects/a.jpg", caption: "Keterangan foto" }
+     ("./a.jpg") atau dengan keterangan:
+     { src: "./a.jpg", caption: "Keterangan foto" }
    • Jangan tulis angka/hasil yang tidak bisa kamu buktikan.
    ===================================================================== */
 
@@ -15,10 +15,10 @@ window.PORTFOLIO = {
   shortName: "Kezia",
   role: "Social Media Specialist & Content Creator",
   location: "Surabaya, Indonesia",
-  photo: "assets/foto-profil.jpg", // foto utama (hero)
-  photoAbout: "assets/foto-about.jpg", // foto di bagian About
-  photoSkills: "assets/foto-kerja.jpg", // foto di bagian Keahlian
-  photoContact: "assets/projects/mc-acara.webp", // foto di bagian Kontak
+  photo: "./foto-profil.jpg", // foto utama (hero)
+  photoAbout: "./foto-about.jpg", // foto di bagian About
+  photoSkills: "./foto-kerja.jpg", // foto di bagian Keahlian
+  photoContact: "./mc-acara.webp", // foto di bagian Kontak
   // Bidang utama (tampil sebagai tombol cokelat)
   expertise: ["Social media management", "Content creation", "Live hosting", "MC & moderator", "UX research"],
   // Tempat aku berkarya (tampil sebagai lingkaran)
@@ -56,7 +56,7 @@ window.PORTFOLIO = {
     email: "keziaanatasya51@gmail.com",
     linkedin: "https://www.linkedin.com/in/kezia-anatasya",
     instagram: "", // opsional
-    cv: "assets/CV-Kezia-Manalu.pdf",
+    cv: "./CV-Kezia-Manalu.pdf",
     oldPortfolio: "" // link folder Drive portofolio lama (opsional), harus dibagikan publik
   },
 
@@ -130,7 +130,7 @@ window.PORTFOLIO = {
       ],
       result: "", // isi nanti, mis. "Reels ditonton 120 rb kali (insight Instagram)". Hanya angka yang ada buktinya.
       images: [
-        { src: "assets/projects/simetrie-tim.jpg", caption: "Bersama tim saat magang di Simetrie" }
+        { src: "./simetrie-tim.jpg", caption: "Bersama tim saat magang di Simetrie" }
       ], // tambahkan screenshot insight reels di sini
       links: [
         { label: "Tonton reels yang viral", url: "https://www.instagram.com/reel/DYKDSklJ3hd/" },
@@ -152,7 +152,7 @@ window.PORTFOLIO = {
       ],
       result: "",
       images: [
-        { src: "assets/foto-kerja.jpg", caption: "Saat magang di Simetrie" }
+        { src: "./foto-kerja.jpg", caption: "Saat magang di Simetrie" }
       ],
       links: [{ label: "Tonton reels", url: "https://www.instagram.com/reel/DYzOL98J1g1/" }]
     },
@@ -173,7 +173,7 @@ window.PORTFOLIO = {
       ],
       result: "", // isi nanti jika ada bukti hasil
       images: [
-        { src: "assets/projects/pansus-hut-ri-81.png", caption: "Postingan LinkedIn Pansus Studio: HUT ke-81 RI" }
+        { src: "./pansus-hut-ri-81.png", caption: "Postingan LinkedIn Pansus Studio: HUT ke-81 RI" }
       ],
       links: [{ label: "Lihat contoh postingan", url: "https://lnkd.in/p/dApDQHGX" }]
     },
@@ -196,9 +196,9 @@ window.PORTFOLIO = {
       ],
       result: "",
       images: [
-        { src: "assets/projects/mc-db-art-sport.webp", caption: "MC di DB Art and Sport Competition, 5–6 Oktober" },
-        { src: "assets/projects/mc-rapat-kerja.webp", caption: "MC di Rapat Kerja" },
-        { src: "assets/projects/mc-acara.webp", caption: "MC di Retret UK3P (acara rohani)" }
+        { src: "./mc-db-art-sport.webp", caption: "MC di DB Art and Sport Competition, 5–6 Oktober" },
+        { src: "./mc-rapat-kerja.webp", caption: "MC di Rapat Kerja" },
+        { src: "./mc-acara.webp", caption: "MC di Retret UK3P (acara rohani)" }
       ],
       links: []
     },
@@ -220,7 +220,7 @@ window.PORTFOLIO = {
       ],
       result: "",
       images: [
-        { src: "assets/projects/nabasa-cover.jpg", caption: "Cover Eps. 3: Gemilang di Tanah Rantau" }
+        { src: "./nabasa-cover.jpg", caption: "Cover Eps. 3: Gemilang di Tanah Rantau" }
       ],
       links: [{ label: "Dengarkan Eps. 3 di Spotify", url: "https://open.spotify.com/episode/5QxFWJTfezM3GOrUUG6QjZ" }]
     },
@@ -242,7 +242,7 @@ window.PORTFOLIO = {
       ],
       result: "Terbit sebagai: Manalu, K. A. C., Rahman, M. F. W., Syahputra, M. F. D., & Dhenabayu, R. (2026). Sisfo: Jurnal Ilmiah Sistem Informasi, 10(2), 544–554.",
       images: [
-        { src: "assets/articles/jurnal-sisfo.png", caption: "Halaman artikel di Sisfo: Jurnal Ilmiah Sistem Informasi, Vol. 10 No. 2, Oktober 2026" }
+        { src: "./jurnal-sisfo.png", caption: "Halaman artikel di Sisfo: Jurnal Ilmiah Sistem Informasi, Vol. 10 No. 2, Oktober 2026" }
       ], // tambahkan screenshot prototipe Figma jika ada
       links: [
         { label: "Baca di jurnal Sisfo", url: "https://ojs.unimal.ac.id/sisfo/article/view/28340" },
@@ -255,7 +255,7 @@ window.PORTFOLIO = {
   caseStudies: [
     {
       id: "simetrie",
-      image: "assets/projects/simetrie-tim.jpg",
+      image: "./simetrie-tim.jpg",
       position: "center 78%",
       text: "Enam bulan di digital agency: ikut brainstorming ide konten dan strategi media sosial untuk klien, termasuk klien skincare, menulis copy untuk Instagram dan TikTok, dan menjadi host live untuk brand klien. Salah satu reels yang aku kerjakan viral dan disematkan di profil @simetrie.id.",
       stats: [
@@ -266,7 +266,7 @@ window.PORTFOLIO = {
     },
     {
       id: "pansus",
-      image: "assets/projects/pansus-hut-ri-81.png",
+      image: "./pansus-hut-ri-81.png",
       text: "Memegang konten LinkedIn Pansus Studio dari hulu ke hilir: menyiapkan materi sesuai tujuan konten, membuat postingan, sampai mengunggah dan mempublikasikannya, dengan fokus pada konten yang mendorong interaksi audiens.",
       stats: [
         { big: "3 bln", small: "magang, Jun–Agu 2026" },
@@ -276,7 +276,7 @@ window.PORTFOLIO = {
     },
     {
       id: "nabasa",
-      image: "assets/projects/nabasa-cover.jpg",
+      image: "./nabasa-cover.jpg",
       text: "Di NABASA aku merencanakan konsep episode podcast, ikut rekaman, dan mempublikasikannya di Spotify. Di Eps. 3 \"Gemilang di Tanah Rantau\" aku tampil sebagai podcaster.",
       stats: [
         { big: "Eps. 3", small: "sebagai podcaster" },
@@ -300,7 +300,7 @@ window.PORTFOLIO = {
       outlet: "Sisfo: Jurnal Ilmiah Sistem Informasi · 10(2), 544–554",
       date: "Oktober 2026 · Penulis pertama · Jurnal terakreditasi SINTA 3",
       url: "https://ojs.unimal.ac.id/sisfo/article/view/28340",
-      image: "assets/articles/jurnal-sisfo.png"
+      image: "./jurnal-sisfo.png"
     }
   ]
 };
